@@ -9,19 +9,19 @@ ligamx: 157 partidos (2026-11-27 el más reciente)
 nfl: ok (nflverse)
 elo: ok
 data.json: NO se actualizó. Traceback (most recent call last):
-  File "/tmp/tmp4q7z5fbo/build_data.py", line 160, in <module>
+  File "/tmp/tmpi78cq7e0/build_data.py", line 160, in <module>
     t = {"n": n, "ab": ab, "w": w_, "l": l_, "t": t_, "conf": conf} | blend_pts(n, w_, l_, t_, NFL_PRIOR[n], 24, 6); teams.append(t)
                                                                                                ~~~~~~~~~^^^
 KeyError: '2026-11-26 15:30'
 
 AVISO: data.json se queda como estaba
 == 1b) NFL: proyecciones de jugadores (nflverse) ==
-props: 24 partidos, 316 jugadores (datos hasta la semana 12)
+props: 25 partidos, 331 jugadores (datos hasta la semana 12)
 == 2) Cuotas, partidos de hoy, alineaciones e historial ==
 selecciones: 0 partidos
-{"n_signals": 129, "n_closed": 38, "clv": 0.0243, "pos": 0.737, "since": "2026-11-18T00:13:54.546Z"} 104 eventos
-154 partidos
-{"creditos_antes": 222, "creditos_restantes": "211", "ligas_sin_consulta": ["soccer_mexico_ligamx", "basketball_nba", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "ok (47 partidos, 54 consultas)", "historial": "29 jugadas nuevas, 22 calificadas (16 créditos)"}
+{"n_signals": 133, "n_closed": 56, "clv": 0.0207, "pos": 0.696, "since": "2026-11-18T00:13:54.546Z"} 83 eventos
+135 partidos
+{"creditos_antes": 191, "creditos_restantes": "180", "ligas_sin_consulta": ["soccer_mexico_ligamx", "basketball_nba", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "ok (25 partidos, 32 consultas)", "historial": "3 jugadas nuevas, 0 calificadas (0 créditos)"}
 primer tiempo: 0 partidos calificados
 == 3) Revisión de seguridad ==
 OK
