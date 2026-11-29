@@ -1,4 +1,4 @@
-{"n_signals": 130, "n_closed": 53, "clv": 0.0224, "pos": 0.717, "since": "2026-11-18T00:13:54.546Z"} 8 eventos
-135 partidos
-{"creditos_antes": 195, "creditos_restantes": "191", "ligas_sin_consulta": ["soccer_epl", "soccer_spain_la_liga", "soccer_italy_serie_a", "soccer_germany_bundesliga", "americanfootball_nfl", "soccer_france_ligue_one", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "error: solo en la corrida de la mañana", "historial": "7 jugadas nuevas, 0 calificadas (0 créditos)"}
+{"n_signals": 135, "n_closed": 82, "clv": 0.0276, "pos": 0.732, "since": "2026-11-18T00:13:54.546Z"} 8 eventos
+148 partidos
+{"creditos_antes": 180, "creditos_restantes": "176", "ligas_sin_consulta": ["soccer_epl", "soccer_spain_la_liga", "soccer_italy_serie_a", "soccer_germany_bundesliga", "americanfootball_nfl", "soccer_france_ligue_one", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "error: solo en la corrida de la mañana", "historial": "9 jugadas nuevas, 0 calificadas (0 créditos)"}
 telegram: sin token
