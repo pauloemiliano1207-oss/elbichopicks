@@ -1,28 +1,28 @@
 == 1) Tablas, récord y Elo (football-data.co.uk, nflverse, The Odds API, eloratings) ==
-nba: hoy no toca (cada 3 días)
-epl: 110 partidos (2026-11-23 el más reciente)
-laliga: 129 partidos (2026-11-23 el más reciente)
-seriea: 120 partidos (2026-11-23 el más reciente)
-bund: 90 partidos (2026-11-22 el más reciente)
-ligue1: 99 partidos (2026-11-22 el más reciente)
+nba: 26 partidos nuevos sumados al récord
+epl: 120 partidos (2026-11-29 el más reciente)
+laliga: 138 partidos (2026-11-29 el más reciente)
+seriea: 128 partidos (2026-11-29 el más reciente)
+bund: 99 partidos (2026-11-29 el más reciente)
+ligue1: 108 partidos (2026-11-29 el más reciente)
 ligamx: 157 partidos (2026-11-27 el más reciente)
 nfl: ok (nflverse)
 elo: ok
 data.json: NO se actualizó. Traceback (most recent call last):
-  File "/tmp/tmpi78cq7e0/build_data.py", line 160, in <module>
+  File "/tmp/tmpl7i49jbj/build_data.py", line 160, in <module>
     t = {"n": n, "ab": ab, "w": w_, "l": l_, "t": t_, "conf": conf} | blend_pts(n, w_, l_, t_, NFL_PRIOR[n], 24, 6); teams.append(t)
                                                                                                ~~~~~~~~~^^^
 KeyError: '2026-11-26 15:30'
 
 AVISO: data.json se queda como estaba
 == 1b) NFL: proyecciones de jugadores (nflverse) ==
-props: 25 partidos, 331 jugadores (datos hasta la semana 12)
+props: 15 partidos, 201 jugadores (datos hasta la semana 12)
 == 2) Cuotas, partidos de hoy, alineaciones e historial ==
 selecciones: 0 partidos
-{"n_signals": 133, "n_closed": 56, "clv": 0.0207, "pos": 0.696, "since": "2026-11-18T00:13:54.546Z"} 83 eventos
-135 partidos
-{"creditos_antes": 191, "creditos_restantes": "180", "ligas_sin_consulta": ["soccer_mexico_ligamx", "basketball_nba", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "ok (25 partidos, 32 consultas)", "historial": "3 jugadas nuevas, 0 calificadas (0 créditos)"}
-primer tiempo: 0 partidos calificados
+{"n_signals": 148, "n_closed": 82, "clv": 0.0276, "pos": 0.732, "since": "2026-11-18T00:13:54.546Z"} 77 eventos
+154 partidos
+{"creditos_antes": 174, "creditos_restantes": "166", "ligas_sin_consulta": ["soccer_germany_bundesliga", "soccer_mexico_ligamx", "basketball_nba", "soccer_france_ligue_one", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "ok (15 partidos, 22 consultas)", "historial": "1 jugadas nuevas, 64 calificadas (16 créditos)"}
+primer tiempo: 18 partidos calificados
 == 3) Revisión de seguridad ==
 OK
 == 4) Aviso por Telegram ==
