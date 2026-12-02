@@ -9,26 +9,20 @@ ligamx: 161 partidos (2026-11-30 el más reciente)
 nfl: ok (nflverse)
 elo: ok
 data.json: NO se actualizó. Traceback (most recent call last):
-  File "/tmp/tmp2o_vn765/build_data.py", line 160, in <module>
+  File "/tmp/tmpv0s1h07m/build_data.py", line 160, in <module>
     t = {"n": n, "ab": ab, "w": w_, "l": l_, "t": t_, "conf": conf} | blend_pts(n, w_, l_, t_, NFL_PRIOR[n], 24, 6); teams.append(t)
                                                                                                ~~~~~~~~~^^^
 KeyError: '2026-11-26 15:30'
 
 AVISO: data.json se queda como estaba
 == 1b) NFL: proyecciones de jugadores (nflverse) ==
-pass_yds {"params": {"alpha": 0, "beta": 0.5, "home": 1.0}, "n_val": 254, "mae": 57.78, "mae_promedio_simple": 57.86, "mejora_%": 0.1, "calibracion (n, real, modelo)": {"20-30%": [254, 0.295, 0.254], "50-60%": [240, 0.521, 0.505], "70-80%": [254, 0.764, 0.716], "90-100%": [253, 0.917, 0.909]}, "linea_segura": {"n": 254, "acierto": 0.76}}
-pass_td {"params": {"alpha": 1.2, "beta": 0, "home": 1.0}, "n_val": 250, "mae": 0.86, "mae_promedio_simple": 0.9, "mejora_%": 4.6, "calibracion (n, real, modelo)": {"20-30%": [90, 0.2, 0.262], "30-40%": [204, 0.333, 0.355], "40-50%": [231, 0.476, 0.449], "50-60%": [204, 0.52, 0.547], "60-70%": [165, 0.739, 0.647], "70-80%": [93, 0.774, 0.746]}, "linea_segura": {"n": 187, "acierto": 0.829}}
-rush_yds {"params": {"alpha": 0.4, "beta": 0, "home": 1.03}, "n_val": 606, "mae": 23.44, "mae_promedio_simple": 23.6, "mejora_%": 0.7, "calibracion (n, real, modelo)": {"30-40%": [626, 0.318, 0.336], "40-50%": [562, 0.443, 0.446], "50-60%": [535, 0.516, 0.551], "60-70%": [536, 0.666, 0.665], "70-80%": [150, 0.62, 0.728]}, "linea_segura": {"n": 606, "acierto": 0.729}}
-rec_yds {"params": {"alpha": 0.4, "beta": 0, "home": 1.0}, "n_val": 1483, "mae": 23.04, "mae_promedio_simple": 23.18, "mejora_%": 0.6, "calibracion (n, real, modelo)": {"20-30%": [706, 0.316, 0.285], "30-40%": [1767, 0.388, 0.349], "40-50%": [1035, 0.444, 0.45], "50-60%": [1190, 0.536, 0.54], "60-70%": [1227, 0.623, 0.633]}, "linea_segura": {"n": 1483, "acierto": 0.755}}
-rec {"params": {"alpha": 0, "beta": 0, "home": 1.0}, "n_val": 1555, "mae": 1.58, "mae_promedio_simple": 1.58, "mejora_%": 0.0, "calibracion (n, real, modelo)": {"10-20%": [46, 0.217, 0.187], "20-30%": [755, 0.275, 0.259], "30-40%": [1176, 0.344, 0.349], "40-50%": [1585, 0.479, 0.453], "50-60%": [1244, 0.551, 0.552], "60-70%": [926, 0.675, 0.645], "70-80%": [388, 0.742, 0.74], "80-90%": [100, 0.93, 0.882]}, "linea_segura": {"n": 1555, "acierto": 0.843}}
-any_td {"params": {"alpha": 0.8, "beta": 0, "home": 1.0}, "n_val": 1330, "mae": 0.5, "mae_promedio_simple": 0.5, "mejora_%": 0.6, "calibracion (n, real, modelo)": {"10-20%": [1120, 0.211, 0.16], "20-30%": [1665, 0.24, 0.248], "30-40%": [1314, 0.314, 0.345], "40-50%": [737, 0.346, 0.444], "50-60%": [340, 0.521, 0.542], "60-70%": [125, 0.568, 0.645]}, "linea_segura": {"n": 0, "acierto": 0.0}}
-props: 14 partidos, 187 jugadores (datos hasta la semana 12)
+props: 15 partidos, 204 jugadores (datos hasta la semana 12)
 == 2) Cuotas, partidos de hoy, alineaciones e historial ==
 selecciones: 0 partidos
-{"n_signals": 155, "n_closed": 87, "clv": 0.0288, "pos": 0.736, "since": "2026-11-18T00:13:54.546Z"} 42 eventos
-153 partidos
-{"creditos_antes": 500, "creditos_restantes": "496", "ligas_sin_consulta": ["soccer_italy_serie_a", "soccer_germany_bundesliga", "soccer_mexico_ligamx", "basketball_nba", "americanfootball_nfl", "soccer_france_ligue_one", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "ok (19 partidos, 26 consultas)", "historial": "10 jugadas nuevas, 0 calificadas (0 créditos)"}
-primer tiempo: 0 partidos calificados
+{"n_signals": 167, "n_closed": 88, "clv": 0.0288, "pos": 0.739, "since": "2026-11-18T00:13:54.546Z"} 111 eventos
+169 partidos
+{"creditos_antes": 492, "creditos_restantes": "481", "ligas_sin_consulta": ["soccer_mexico_ligamx", "basketball_nba", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "error: HTTP Error 502: Bad Gateway", "historial": "2 jugadas nuevas, 20 calificadas (10 créditos)"}
+primer tiempo: 1 partidos calificados
 == 3) Revisión de seguridad ==
 OK
 == 4) Aviso por Telegram ==
