@@ -1,7 +1,7 @@
 == 1) Tablas, récord y Elo (football-data.co.uk, nflverse, The Odds API, eloratings) ==
-nba: hoy no toca (cada 3 días)
-epl: 120 partidos (2026-11-29 el más reciente)
-laliga: 139 partidos (2026-11-30 el más reciente)
+nba: 26 partidos nuevos sumados al récord
+epl: 129 partidos (2026-12-02 el más reciente)
+laliga: 141 partidos (2026-12-02 el más reciente)
 seriea: 130 partidos (2026-11-30 el más reciente)
 bund: 99 partidos (2026-11-29 el más reciente)
 ligue1: 108 partidos (2026-11-29 el más reciente)
@@ -9,7 +9,7 @@ ligamx: 161 partidos (2026-11-30 el más reciente)
 nfl: ok (nflverse)
 elo: ok
 data.json: NO se actualizó. Traceback (most recent call last):
-  File "/tmp/tmpv0s1h07m/build_data.py", line 160, in <module>
+  File "/tmp/tmpupzo3hi2/build_data.py", line 160, in <module>
     t = {"n": n, "ab": ab, "w": w_, "l": l_, "t": t_, "conf": conf} | blend_pts(n, w_, l_, t_, NFL_PRIOR[n], 24, 6); teams.append(t)
                                                                                                ~~~~~~~~~^^^
 KeyError: '2026-11-26 15:30'
@@ -19,10 +19,10 @@ AVISO: data.json se queda como estaba
 props: 15 partidos, 204 jugadores (datos hasta la semana 12)
 == 2) Cuotas, partidos de hoy, alineaciones e historial ==
 selecciones: 0 partidos
-{"n_signals": 167, "n_closed": 88, "clv": 0.0288, "pos": 0.739, "since": "2026-11-18T00:13:54.546Z"} 111 eventos
-169 partidos
-{"creditos_antes": 492, "creditos_restantes": "481", "ligas_sin_consulta": ["soccer_mexico_ligamx", "basketball_nba", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "error: HTTP Error 502: Bad Gateway", "historial": "2 jugadas nuevas, 20 calificadas (10 créditos)"}
-primer tiempo: 1 partidos calificados
+{"n_signals": 178, "n_closed": 95, "clv": 0.0326, "pos": 0.747, "since": "2026-11-18T00:13:54.546Z"} 111 eventos
+161 partidos
+{"creditos_antes": 465, "creditos_restantes": "454", "ligas_sin_consulta": ["soccer_mexico_ligamx", "basketball_nba", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "ok (48 partidos, 55 consultas)", "historial": "4 jugadas nuevas, 0 calificadas (0 créditos)"}
+primer tiempo: 0 partidos calificados
 == 3) Revisión de seguridad ==
 OK
 == 4) Aviso por Telegram ==
