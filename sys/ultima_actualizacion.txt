@@ -1,28 +1,28 @@
 == 1) Tablas, récord y Elo (football-data.co.uk, nflverse, The Odds API, eloratings) ==
-nba: 26 partidos nuevos sumados al récord
-epl: 129 partidos (2026-12-02 el más reciente)
+nba: hoy no toca (cada 3 días)
+epl: 130 partidos (2026-12-03 el más reciente)
 laliga: 141 partidos (2026-12-02 el más reciente)
 seriea: 130 partidos (2026-11-30 el más reciente)
 bund: 99 partidos (2026-11-29 el más reciente)
 ligue1: 108 partidos (2026-11-29 el más reciente)
-ligamx: 161 partidos (2026-11-30 el más reciente)
+ligamx: 163 partidos (2026-12-04 el más reciente)
 nfl: ok (nflverse)
 elo: ok
 data.json: NO se actualizó. Traceback (most recent call last):
-  File "/tmp/tmpupzo3hi2/build_data.py", line 160, in <module>
+  File "/tmp/tmprudui9_z/build_data.py", line 160, in <module>
     t = {"n": n, "ab": ab, "w": w_, "l": l_, "t": t_, "conf": conf} | blend_pts(n, w_, l_, t_, NFL_PRIOR[n], 24, 6); teams.append(t)
                                                                                                ~~~~~~~~~^^^
 KeyError: '2026-11-26 15:30'
 
 AVISO: data.json se queda como estaba
 == 1b) NFL: proyecciones de jugadores (nflverse) ==
-props: 15 partidos, 204 jugadores (datos hasta la semana 12)
+props: 14 partidos, 187 jugadores (datos hasta la semana 13)
 == 2) Cuotas, partidos de hoy, alineaciones e historial ==
 selecciones: 0 partidos
-{"n_signals": 178, "n_closed": 95, "clv": 0.0326, "pos": 0.747, "since": "2026-11-18T00:13:54.546Z"} 111 eventos
-161 partidos
-{"creditos_antes": 465, "creditos_restantes": "454", "ligas_sin_consulta": ["soccer_mexico_ligamx", "basketball_nba", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "ok (48 partidos, 55 consultas)", "historial": "4 jugadas nuevas, 0 calificadas (0 créditos)"}
-primer tiempo: 0 partidos calificados
+{"n_signals": 191, "n_closed": 96, "clv": 0.0331, "pos": 0.75, "since": "2026-11-18T00:13:54.546Z"} 96 eventos
+154 partidos
+{"creditos_antes": 450, "creditos_restantes": "441", "ligas_sin_consulta": ["soccer_mexico_ligamx", "basketball_nba", "americanfootball_nfl", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "ok (50 partidos, 57 consultas)", "historial": "25 jugadas nuevas, 28 calificadas (10 créditos)"}
+primer tiempo: 4 partidos calificados
 == 3) Revisión de seguridad ==
 OK
 == 4) Aviso por Telegram ==
