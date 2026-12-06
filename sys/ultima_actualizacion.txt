@@ -1,5 +1,5 @@
 == 1) Tablas, récord y Elo (football-data.co.uk, nflverse, The Odds API, eloratings) ==
-nba: hoy no toca (cada 3 días)
+nba: 7 partidos nuevos sumados al récord
 epl: 130 partidos (2026-12-03 el más reciente)
 laliga: 141 partidos (2026-12-02 el más reciente)
 seriea: 130 partidos (2026-11-30 el más reciente)
@@ -9,19 +9,19 @@ ligamx: 163 partidos (2026-12-04 el más reciente)
 nfl: ok (nflverse)
 elo: ok
 data.json: NO se actualizó. Traceback (most recent call last):
-  File "/tmp/tmp4qgkxj1p/build_data.py", line 160, in <module>
+  File "/tmp/tmpi4x6mans/build_data.py", line 160, in <module>
     t = {"n": n, "ab": ab, "w": w_, "l": l_, "t": t_, "conf": conf} | blend_pts(n, w_, l_, t_, NFL_PRIOR[n], 24, 6); teams.append(t)
                                                                                                ~~~~~~~~~^^^
 KeyError: '2026-11-26 15:30'
 
 AVISO: data.json se queda como estaba
 == 1b) NFL: proyecciones de jugadores (nflverse) ==
-props: 27 partidos, 351 jugadores (datos hasta la semana 13)
+props: 28 partidos, 363 jugadores (datos hasta la semana 13)
 == 2) Cuotas, partidos de hoy, alineaciones e historial ==
 selecciones: 0 partidos
-{"n_signals": 202, "n_closed": 100, "clv": 0.0302, "pos": 0.73, "since": "2026-11-18T00:13:54.546Z"} 104 eventos
-155 partidos
-{"creditos_antes": 427, "creditos_restantes": "416", "ligas_sin_consulta": ["soccer_mexico_ligamx", "basketball_nba", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "ok (44 partidos, 51 consultas)", "historial": "27 jugadas nuevas, 0 calificadas (0 créditos)"}
+{"n_signals": 212, "n_closed": 122, "clv": 0.0254, "pos": 0.664, "since": "2026-11-18T00:13:54.546Z"} 97 eventos
+133 partidos
+{"creditos_antes": 410, "creditos_restantes": "398", "ligas_sin_consulta": ["soccer_mexico_ligamx", "basketball_nba", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "ok (26 partidos, 33 consultas)", "historial": "3 jugadas nuevas, 34 calificadas (14 créditos)"}
 primer tiempo: 0 partidos calificados
 == 3) Revisión de seguridad ==
 OK
