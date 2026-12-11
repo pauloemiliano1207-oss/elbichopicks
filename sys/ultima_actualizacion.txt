@@ -1,5 +1,5 @@
 == 1) Tablas, récord y Elo (football-data.co.uk, nflverse, The Odds API, eloratings) ==
-nba: 7 partidos nuevos sumados al récord
+nba: hoy no toca (cada 3 días)
 epl: 140 partidos (2026-12-06 el más reciente)
 laliga: 152 partidos (2026-12-07 el más reciente)
 seriea: 140 partidos (2026-12-07 el más reciente)
@@ -9,19 +9,19 @@ ligamx: 165 partidos (2026-12-07 el más reciente)
 nfl: ok (nflverse)
 elo: ok
 data.json: NO se actualizó. Traceback (most recent call last):
-  File "/tmp/tmpml5zx1e1/build_data.py", line 160, in <module>
+  File "/tmp/tmpz4x_5yi8/build_data.py", line 160, in <module>
     t = {"n": n, "ab": ab, "w": w_, "l": l_, "t": t_, "conf": conf} | blend_pts(n, w_, l_, t_, NFL_PRIOR[n], 24, 6); teams.append(t)
                                                                                                ~~~~~~~~~^^^
 KeyError: '2026-11-26 15:30'
 
 AVISO: data.json se queda como estaba
 == 1b) NFL: proyecciones de jugadores (nflverse) ==
-props: 16 partidos, 218 jugadores (datos hasta la semana 13)
+props: 17 partidos, 232 jugadores (datos hasta la semana 13)
 == 2) Cuotas, partidos de hoy, alineaciones e historial ==
 selecciones: 0 partidos
-{"n_signals": 256, "n_closed": 149, "clv": 0.0306, "pos": 0.671, "since": "2026-11-18T00:13:54.546Z"} 110 eventos
-151 partidos
-{"creditos_antes": 341, "creditos_restantes": "330", "ligas_sin_consulta": ["soccer_mexico_ligamx", "basketball_nba", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "ok (44 partidos, 51 consultas)", "historial": "1 jugadas nuevas, 18 calificadas (4 créditos)"}
+{"n_signals": 265, "n_closed": 149, "clv": 0.0306, "pos": 0.671, "since": "2026-11-18T00:13:54.546Z"} 96 eventos
+152 partidos
+{"creditos_antes": 322, "creditos_restantes": "313", "ligas_sin_consulta": ["soccer_mexico_ligamx", "basketball_nba", "americanfootball_nfl", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "ok (48 partidos, 55 consultas)", "historial": "11 jugadas nuevas, 0 calificadas (0 créditos)"}
 primer tiempo: 0 partidos calificados
 == 3) Revisión de seguridad ==
 OK
