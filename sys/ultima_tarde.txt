@@ -1,4 +1,4 @@
-{"n_signals": 330, "n_closed": 244, "clv": 0.036, "pos": 0.697, "since": "2026-11-18T00:13:54.546Z"} 4 eventos
-164 partidos
-{"creditos_antes": 119, "creditos_restantes": "117", "ligas_sin_consulta": ["soccer_epl", "soccer_spain_la_liga", "soccer_italy_serie_a", "soccer_germany_bundesliga", "soccer_mexico_ligamx", "americanfootball_nfl", "soccer_france_ligue_one", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "error: solo en la corrida de la mañana", "historial": "2 jugadas nuevas, 0 calificadas (0 créditos)"}
-telegram: sin token
+{"n_signals": 333, "n_closed": 244, "clv": 0.036, "pos": 0.697, "since": "2026-11-18T00:13:54.546Z"} 5 eventos
+157 partidos
+{"creditos_antes": 109, "creditos_restantes": "107", "ligas_sin_consulta": ["soccer_epl", "soccer_spain_la_liga", "soccer_italy_serie_a", "soccer_germany_bundesliga", "soccer_mexico_ligamx", "americanfootball_nfl", "soccer_france_ligue_one", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "error: solo en la corrida de la mañana", "historial": "1 jugadas nuevas, 0 calificadas (0 créditos)"}
+telegram: sin NBA ni Liga MX hoy
