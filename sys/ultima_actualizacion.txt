@@ -1,6 +1,6 @@
 == 1) Tablas, récord y Elo (football-data.co.uk, nflverse, The Odds API, eloratings) ==
 nba: hoy no toca (cada 3 días)
-epl: 160 partidos (2026-12-21 el más reciente)
+epl: 170 partidos (2026-12-27 el más reciente)
 laliga: 172 partidos (2026-12-21 el más reciente)
 seriea: 160 partidos (2026-12-20 el más reciente)
 bund: 126 partidos (2026-12-20 el más reciente)
@@ -9,20 +9,26 @@ ligamx: 167 partidos (2026-12-14 el más reciente)
 nfl: ok (nflverse)
 elo: ok
 data.json: NO se actualizó. Traceback (most recent call last):
-  File "/tmp/tmph_cdgta9/build_data.py", line 160, in <module>
+  File "/tmp/tmpckpzzmqf/build_data.py", line 160, in <module>
     t = {"n": n, "ab": ab, "w": w_, "l": l_, "t": t_, "conf": conf} | blend_pts(n, w_, l_, t_, NFL_PRIOR[n], 24, 6); teams.append(t)
                                                                                                ~~~~~~~~~^^^
 KeyError: '2026-11-26 15:30'
 
 AVISO: data.json se queda como estaba
 == 1b) NFL: proyecciones de jugadores (nflverse) ==
-props: 17 partidos, 226 jugadores (datos hasta la semana 16)
+pass_yds {"params": {"alpha": 0, "beta": 0.5, "home": 1.0}, "n_val": 365, "mae": 56.6, "mae_promedio_simple": 56.89, "mejora_%": 0.5, "calibracion (n, real, modelo)": {"20-30%": [365, 0.279, 0.253], "50-60%": [344, 0.512, 0.505], "70-80%": [365, 0.764, 0.716], "90-100%": [364, 0.907, 0.909]}, "linea_segura": {"n": 365, "acierto": 0.762}}
+pass_td {"params": {"alpha": 1.2, "beta": 0, "home": 1.0}, "n_val": 358, "mae": 0.9, "mae_promedio_simple": 0.95, "mejora_%": 4.7, "calibracion (n, real, modelo)": {"20-30%": [130, 0.231, 0.265], "30-40%": [283, 0.332, 0.354], "40-50%": [339, 0.466, 0.452], "50-60%": [303, 0.535, 0.547], "60-70%": [224, 0.728, 0.65], "70-80%": [134, 0.761, 0.75]}, "linea_segura": {"n": 265, "acierto": 0.8}}
+rush_yds {"params": {"alpha": 0.4, "beta": 0, "home": 1.03}, "n_val": 877, "mae": 23.26, "mae_promedio_simple": 23.46, "mejora_%": 0.9, "calibracion (n, real, modelo)": {"30-40%": [903, 0.319, 0.336], "40-50%": [808, 0.443, 0.446], "50-60%": [782, 0.523, 0.551], "60-70%": [765, 0.678, 0.665], "70-80%": [224, 0.625, 0.728]}, "linea_segura": {"n": 877, "acierto": 0.735}}
+rec_yds {"params": {"alpha": 0.4, "beta": 0, "home": 1.0}, "n_val": 2162, "mae": 22.62, "mae_promedio_simple": 22.79, "mejora_%": 0.7, "calibracion (n, real, modelo)": {"20-30%": [1025, 0.309, 0.284], "30-40%": [2566, 0.39, 0.349], "40-50%": [1514, 0.456, 0.45], "50-60%": [1737, 0.538, 0.54], "60-70%": [1796, 0.624, 0.633]}, "linea_segura": {"n": 2162, "acierto": 0.755}}
+rec {"params": {"alpha": 0, "beta": 0, "home": 1.0}, "n_val": 2240, "mae": 1.56, "mae_promedio_simple": 1.56, "mejora_%": 0.0, "calibracion (n, real, modelo)": {"10-20%": [72, 0.222, 0.187], "20-30%": [1102, 0.275, 0.26], "30-40%": [1670, 0.361, 0.349], "40-50%": [2273, 0.476, 0.453], "50-60%": [1836, 0.568, 0.553], "60-70%": [1280, 0.677, 0.645], "70-80%": [574, 0.761, 0.74], "80-90%": [153, 0.908, 0.882]}, "linea_segura": {"n": 2240, "acierto": 0.847}}
+any_td {"params": {"alpha": 0.8, "beta": 0, "home": 1.0}, "n_val": 1959, "mae": 0.48, "mae_promedio_simple": 0.49, "mejora_%": 0.9, "calibracion (n, real, modelo)": {"10-20%": [1812, 0.194, 0.159], "20-30%": [2444, 0.254, 0.249], "30-40%": [1832, 0.314, 0.346], "40-50%": [1059, 0.353, 0.444], "50-60%": [493, 0.521, 0.544], "60-70%": [171, 0.556, 0.644]}, "linea_segura": {"n": 0, "acierto": 0.0}}
+props: 16 partidos, 214 jugadores (datos hasta la semana 16)
 == 2) Cuotas, partidos de hoy, alineaciones e historial ==
 selecciones: 0 partidos
-{"n_signals": 345, "n_closed": 257, "clv": 0.0349, "pos": 0.704, "since": "2026-11-18T00:13:54.546Z"} 35 eventos
-143 partidos
-{"creditos_antes": 81, "creditos_restantes": "77", "ligas_sin_consulta": ["soccer_spain_la_liga", "soccer_italy_serie_a", "soccer_germany_bundesliga", "soccer_mexico_ligamx", "basketball_nba", "soccer_france_ligue_one", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "ok (10 partidos, 17 consultas)", "historial": "3 jugadas nuevas, 26 calificadas (6 créditos)"}
-primer tiempo: 0 partidos calificados
+{"n_signals": 347, "n_closed": 257, "clv": 0.0349, "pos": 0.704, "since": "2026-11-18T00:13:54.546Z"} 20 eventos
+147 partidos
+{"creditos_antes": 69, "creditos_restantes": "67", "ligas_sin_consulta": ["soccer_spain_la_liga", "soccer_italy_serie_a", "soccer_germany_bundesliga", "soccer_mexico_ligamx", "basketball_nba", "americanfootball_nfl", "soccer_france_ligue_one", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "ok (18 partidos, 25 consultas)", "historial": "16 jugadas nuevas, 0 calificadas (0 créditos)"}
+primer tiempo: 6 partidos calificados
 == 3) Revisión de seguridad ==
 OK
 == 4) Aviso por Telegram ==
