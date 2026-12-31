@@ -1,6 +1,6 @@
 == 1) Tablas, récord y Elo (football-data.co.uk, nflverse, The Odds API, eloratings) ==
-nba: 25 partidos nuevos sumados al récord
-epl: 170 partidos (2026-12-27 el más reciente)
+nba: hoy no toca (cada 3 días)
+epl: 180 partidos (2026-12-30 el más reciente)
 laliga: 172 partidos (2026-12-21 el más reciente)
 seriea: 160 partidos (2026-12-20 el más reciente)
 bund: 126 partidos (2026-12-20 el más reciente)
@@ -9,7 +9,7 @@ ligamx: 167 partidos (2026-12-14 el más reciente)
 nfl: ok (nflverse)
 elo: ok
 data.json: NO se actualizó. Traceback (most recent call last):
-  File "/tmp/tmpqqeidwy5/build_data.py", line 160, in <module>
+  File "/tmp/tmpxva_gzoe/build_data.py", line 160, in <module>
     t = {"n": n, "ab": ab, "w": w_, "l": l_, "t": t_, "conf": conf} | blend_pts(n, w_, l_, t_, NFL_PRIOR[n], 24, 6); teams.append(t)
                                                                                                ~~~~~~~~~^^^
 KeyError: '2026-11-26 15:30'
@@ -19,10 +19,10 @@ AVISO: data.json se queda como estaba
 props: 16 partidos, 220 jugadores (datos hasta la semana 16)
 == 2) Cuotas, partidos de hoy, alineaciones e historial ==
 selecciones: 0 partidos
-{"n_signals": 358, "n_closed": 260, "clv": 0.0339, "pos": 0.7, "since": "2026-11-18T00:13:54.546Z"} 91 eventos
-141 partidos
-{"creditos_antes": 63, "creditos_restantes": "54", "ligas_sin_consulta": ["soccer_germany_bundesliga", "soccer_mexico_ligamx", "basketball_nba", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "ok (27 partidos, 34 consultas)", "historial": "1 jugadas nuevas, 13 calificadas (6 créditos)"}
-primer tiempo: 0 partidos calificados
+{"n_signals": 366, "n_closed": 265, "clv": 0.0322, "pos": 0.691, "since": "2026-11-18T00:13:54.546Z"} 94 eventos
+146 partidos
+{"creditos_antes": 46, "creditos_restantes": "37", "ligas_sin_consulta": ["soccer_germany_bundesliga", "soccer_mexico_ligamx", "basketball_nba", "soccer_uefa_champs_league", "soccer_uefa_nations_league"], "cuotas": "ok", "alineaciones": "ok (35 partidos, 42 consultas)", "historial": "6 jugadas nuevas, 0 calificadas (0 créditos)"}
+primer tiempo: 1 partidos calificados
 == 3) Revisión de seguridad ==
 OK
 == 4) Aviso por Telegram ==
